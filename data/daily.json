@@ -1,28 +1,5 @@
 {
   "days": {
-    "2026-10-29": {
-      "runs": 3,
-      "partial": false,
-      "best": {
-        "CXR": {
-          "total": 61800.0,
-          "key": "eeb49d0225f2abec320659821a9b3eb42b47e636eab79627d7f13492ef969897",
-          "block": "<b>Москва ↔ Нячанг · ≤1 пересадки</b>\n26.04–09.05 · <b>61800 ₽</b> · <a href=\"https://www.aviasales.ru/search/MOW2604CXR09051?t=VN18087570001808846400001250SVOHANCXR18098658001809961200001830CXRHANSVO_dc2549ed83613d2c49f466f8ecf70af5_61798&amp;search_date=28102026&amp;expected_price_uuid=01a183b0-fef3-8030-65fe-3e1e83ef938a&amp;static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&amp;itinerary_key=DARmVO7mhHbC9La5r-lHqg&amp;origin_airports=1&amp;destination_airports=0&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=61800\">Билет RT</a>",
-          "observed": "07:33"
-        },
-        "HKT": {
-          "total": 51169.0,
-          "key": "d27968004d4cdd359bde86fcd7494b05d5151cfe34685eae526f6a22944728df",
-          "block": "<b>Москва ↔ Пхукет · ≤1 пересадки</b>\n21.03–02.04 · <b>51169 ₽</b> · <a href=\"https://www.aviasales.ru/search/MOW2103HKT01041?t=CZ18056709001805819100002230SVOCANHKT18065976001806674700001525HKTCANSVO_052e9b7faca3b68b73e4e3602a8e233c_51284&amp;search_date=29102026&amp;expected_price_uuid=01a18829-f2d9-8030-ab6d-1ae4f6f64c16&amp;static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&amp;itinerary_key=OeiFOlzsCx8J1STj6EwZHA&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=51169\">Билет RT</a>",
-          "observed": "17:57"
-        }
-      },
-      "messages": [
-        "<b>🌙 Итоги дня · 29.10.2026 МСК</b>\nМинимумы за день · туда-обратно\n\n<b>Москва ↔ Нячанг · ≤1 пересадки</b>\n26.04–09.05 · <b>61800 ₽</b> · <a href=\"https://www.aviasales.ru/search/MOW2604CXR09051?t=VN18087570001808846400001250SVOHANCXR18098658001809961200001830CXRHANSVO_dc2549ed83613d2c49f466f8ecf70af5_61798&amp;search_date=28102026&amp;expected_price_uuid=01a183b0-fef3-8030-65fe-3e1e83ef938a&amp;static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&amp;itinerary_key=DARmVO7mhHbC9La5r-lHqg&amp;origin_airports=1&amp;destination_airports=0&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=61800\">Билет RT</a>\nЗамечено в 07:33 МСК\n\n<b>Москва ↔ Пхукет · ≤1 пересадки</b>\n21.03–02.04 · <b>51169 ₽</b> · <a href=\"https://www.aviasales.ru/search/MOW2103HKT01041?t=CZ18056709001805819100002230SVOCANHKT18065976001806674700001525HKTCANSVO_052e9b7faca3b68b73e4e3602a8e233c_51284&amp;search_date=29102026&amp;expected_price_uuid=01a18829-f2d9-8030-ab6d-1ae4f6f64c16&amp;static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&amp;itinerary_key=OeiFOlzsCx8J1STj6EwZHA&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=51169\">Билет RT</a>\nЗамечено в 17:57 МСК\n\nЦены из кеша, найденные за день; наличие и цену проверьте по ссылкам."
-      ],
-      "sent_parts": 1,
-      "sent": true
-    },
     "2026-10-30": {
       "runs": 3,
       "partial": false,
@@ -712,6 +689,24 @@
       ],
       "sent_parts": 1,
       "sent": true
+    },
+    "2026-11-29": {
+      "runs": 1,
+      "partial": false,
+      "best": {
+        "CXR": {
+          "total": 63515.0,
+          "key": "3ae5d62db4117a0f1d05750bfe450e2ec4fb3bbd6620e98af3750cca17535ea4",
+          "block": "<b>Москва ↔ Нячанг · ≤1 пересадки</b>\n30.03–15.04 · <b>63515 ₽</b> · <a href=\"https://www.aviasales.ru/search/MOW3003CXR14041?t=3U18064449001806518100000980SVOTFUCXR18077313001807820400001725CXRTFUSVO_43143cd5deff26af9e3326fa1bdc988d_63855&amp;search_date=28112026&amp;expected_price_uuid=01a22194-dc8a-8030-a715-56e4763d72dd&amp;static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&amp;itinerary_key=sLL93mcANE7kIJzbnHpkxA&amp;origin_airports=1&amp;destination_airports=0&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=63515\">Билет RT</a>",
+          "observed": "08:48"
+        },
+        "HKT": {
+          "total": 53763.0,
+          "key": "6536ef39385209b4d770474ac1b8d12d8c32abc3a4ca38b69c5e793ba2d18847",
+          "block": "<b>Москва ↔ Пхукет · ≤1 пересадки</b>\n20.03–01.04 · <b>53763 ₽</b> · <a href=\"https://www.aviasales.ru/search/MOW2003HKT1?t=S718055836001805733600002260DMEOVBHKT_be76fd29e44c69a9d4714614cef79370_22949&amp;search_date=29112026&amp;expected_price_uuid=01a225d3-80bf-8031-2649-d0af45798508&amp;static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&amp;itinerary_key=0LlqrdmHXa79O6vhPlx8JQ&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=22949\">DME→HKT</a> / <a href=\"https://www.aviasales.ru/search/HKT3103MOW1?t=CA18065100001806594300001645HKTPEKSVO_3d1cf6582b06e4c0827ce4d979d935b3_30814&amp;search_date=28112026&amp;expected_price_uuid=01a22495-3629-8030-2914-dc90295f56d6&amp;static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&amp;itinerary_key=Sch3WyKqoAw1RknLR2OgBQ&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=30814\">HKT→SVO</a>",
+          "observed": "08:48"
+        }
+      }
     }
   }
 }
