@@ -686,7 +686,7 @@
       }
     },
     "2026-12-25": {
-      "runs": 1,
+      "runs": 2,
       "partial": false,
       "best": {
         "CXR": {
