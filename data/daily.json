@@ -686,7 +686,7 @@
       "sent": true
     },
     "2026-12-27": {
-      "runs": 2,
+      "runs": 3,
       "partial": false,
       "best": {
         "CXR": {
@@ -696,10 +696,10 @@
           "observed": "07:30"
         },
         "HKT": {
-          "total": 51419.0,
-          "key": "42bb0fae1e27b83df55f3f6aa0c83bca1a474870c8846cee3a27f5b788e35194",
-          "block": "<b>Москва ↔ Пхукет · ≤1 пересадки</b>\n14.03–26.03 · <b>51419 ₽</b> · <a href=\"https://www.aviasales.ru/search/MOW1403HKT1?t=S718050427001805128800001195DMEOVBHKT_7b463d898d7ba9c0e8f668b828ba06bd_22530&amp;search_date=27122026&amp;expected_price_uuid=01a2b5bb-5254-8031-26e5-b77052206cf4&amp;static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&amp;itinerary_key=r4Dz3AB4V6FtDUm3CZvs0Q&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=22530\">DME→HKT</a> / <a href=\"https://www.aviasales.ru/search/HKT2503MOW1?t=CA18059991001806082800001635HKTPEKSVO_0af2059d188f1dbcb213f8ceda0011f0_28889&amp;search_date=26122026&amp;expected_price_uuid=01a2b4be-3259-8030-6538-4edecf342125&amp;static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&amp;itinerary_key=T3KlF5HfJMDQmnZoRybnpQ&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=28889\">HKT→SVO</a>",
-          "observed": "07:30"
+          "total": 51406.0,
+          "key": "00f1e8569ff4d4beb75326bde0703b615723065e6186a0b2a3a0d471c2495361",
+          "block": "<b>Москва ↔ Пхукет · ≤1 пересадки</b>\n14.03–26.03 · <b>51406 ₽</b> · <a href=\"https://www.aviasales.ru/search/MOW1403HKT1?t=S718050553001805128800000985DMEOVBHKT_9657ec946418b40f9f2012de27690a85_22530&amp;search_date=27122026&amp;expected_price_uuid=01a2b927-b3b6-8030-637f-3576faf57441&amp;static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&amp;itinerary_key=xfCS-RuoPX11Uv-ufbaaZQ&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=22447\">DME→HKT</a> / <a href=\"https://www.aviasales.ru/search/HKT2503MOW1?t=CA18059991001806082800001635HKTPEKSVO_0af2059d188f1dbcb213f8ceda0011f0_29066&amp;search_date=27122026&amp;expected_price_uuid=01a2b915-1bd3-8030-eee4-7efadc79e9c5&amp;static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&amp;itinerary_key=T3KlF5HfJMDQmnZoRybnpQ&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=28959\">HKT→SVO</a>",
+          "observed": "23:23"
         }
       }
     }
