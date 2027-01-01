@@ -686,14 +686,14 @@
       "sent": true
     },
     "2027-01-01": {
-      "runs": 2,
+      "runs": 3,
       "partial": false,
       "best": {
         "CXR": {
-          "total": 58782.0,
-          "key": "539dc45d37b94139b391357d0db1512c5d8ceab6e15fe3f3647f5dc9733352c9",
-          "block": "<b>Москва ↔ Нячанг · ≤1 пересадки</b>\n23.04–09.05 · <b>58782 ₽</b> · <a href=\"https://www.aviasales.ru/search/MOW2304CXR08051?t=VN18084978001808568300000935SVOHANCXR18098034001809874800001430CXRHANSVO_50a64b949cfa96dd9c3e221cd670b043_58892&amp;search_date=29122026&amp;expected_price_uuid=01a2c2c3-3ad1-8031-2e07-8221ac0dbafd&amp;static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&amp;itinerary_key=WC36dBt3hwSNYNyMUhVOHA&amp;origin_airports=1&amp;destination_airports=0&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=58782\">Билет RT</a>",
-          "observed": "00:48"
+          "total": 58541.0,
+          "key": "588cc7f30edd95817d46ca02da5c7c8bd3a47137e012a9bd25e8189dc47abb98",
+          "block": "<b>Москва ↔ Нячанг · ≤1 пересадки</b>\n26.04–11.05 · <b>58541 ₽</b> · <a href=\"https://www.aviasales.ru/search/MOW2604CXR11051?t=VN18087570001808839500001135SVOHANCXR18100437001810134000001745CXRHANSVO_a3ce8df4465ca69ad16153a45b9e9c44_58541&amp;search_date=01012027&amp;expected_price_uuid=01a2d08a-ce47-8030-26ae-aac008605234&amp;static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&amp;itinerary_key=wLdZxk6ydEZRSOPI-5NOHQ&amp;origin_airports=1&amp;destination_airports=0&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=58541\">Билет RT</a>",
+          "observed": "19:23"
         },
         "HKT": {
           "total": 52217.0,
