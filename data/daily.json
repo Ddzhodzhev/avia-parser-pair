@@ -686,7 +686,7 @@
       "sent": true
     },
     "2027-01-02": {
-      "runs": 1,
+      "runs": 2,
       "partial": false,
       "best": {
         "CXR": {
@@ -696,10 +696,10 @@
           "observed": "07:58"
         },
         "HKT": {
-          "total": 56042.0,
-          "key": "cb0f6e597576a980eb6a89343fe50eaa1f3546e1c2fe6066263c222ebaea669d",
-          "block": "<b>Москва ↔ Пхукет · ≤1 пересадки</b>\n04.05–17.05 · <b>56042 ₽</b> · <a href=\"https://www.aviasales.ru/search/MOW0405HKT16051?t=CA18094545001809539100001170SVOPEKHKT18104955001810568700001460HKTPEKSVO_4830378a19ac28276cb1be7e1f15e467_56042&amp;search_date=29122026&amp;expected_price_uuid=01a2c3eb-93dd-8030-a09b-d473a15b1817&amp;static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&amp;itinerary_key=7S9rSNPanLQqC0j55tUm8w&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=56042\">Билет RT</a>",
-          "observed": "07:58"
+          "total": 55040.0,
+          "key": "ef4eb009b376293797f89a9e0d53eec509209745f83bbd7eed66a0699643a45a",
+          "block": "<b>Москва ↔ Пхукет · ≤1 пересадки</b>\n15.04–02.05 · <b>55040 ₽</b> · <a href=\"https://www.aviasales.ru/search/MOW1504HKT1?t=HY18078240001807951500001885VKOTASHKT_d274f4e96c931acf739719dbac72de97_25781&amp;search_date=02012027&amp;expected_price_uuid=01a2d6b7-0b2f-8031-65b1-e8f9d6eb9eb5&amp;static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=JivV9i0Lr-1ssnuTq6uI9Q&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=25781\">VKO→HKT</a> / <a href=\"https://www.aviasales.ru/search/HKT0105MOW1?t=CA18091995001809272700001460HKTPEKSVO_b551c00eb4708209bffb5d20051c69ac_29259&amp;search_date=02012027&amp;expected_price_uuid=01a2d5bc-8146-8031-6e11-1bbf3c011c20&amp;static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&amp;itinerary_key=FnIiZoR-cisQqi62OHCi9g&amp;expected_price_source=share&amp;expected_price_currency=rub&amp;expected_price=29259\">HKT→SVO</a>",
+          "observed": "18:06"
         }
       }
     }
